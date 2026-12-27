@@ -1,0 +1,33 @@
+{
+ "n": 4897,
+ "name": "Period Costume Chronicler",
+ "function": "period costume chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#9bf6ff",
+ "layout": "vitrine",
+ "port": 48970,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (period costume projects)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M46 22 h28 l6 20 -8 8 10 52 H38 L48 50 l-8 -8 Z\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 66 h28 M52 84 h16\" stroke=\"#9bf6ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
